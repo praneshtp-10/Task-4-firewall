@@ -38,13 +38,3 @@ Telnet sends everything, including passwords, as plain text. SSH is the safer ch
 
 Private details are hidden. See the `screenshots` folder.
 
-## Interview questions
-
-1. **What is a firewall?** Software or hardware that allows or blocks network traffic based on rules.
-2. **Stateful vs stateless?** A stateful firewall remembers connections, so replies are matched to them. A stateless one checks every packet on its own.
-3. **Inbound and outbound rules?** Inbound rules control connections coming in. Outbound rules control connections going out.
-4. **How does UFW simplify things?** It gives short commands like `ufw allow 22/tcp` instead of long iptables rules.
-5. **Why block port 23?** Telnet sends passwords and data as plain text.
-6. **Common mistakes?** Allowing too much, leaving old rules, ignoring outbound traffic and not testing rules.
-7. **How does it improve security?** It reduces the ports and services others can reach.
-8. **What is NAT?** Network Address Translation changes IP addresses as traffic passes, so many private devices can share one public IP.
